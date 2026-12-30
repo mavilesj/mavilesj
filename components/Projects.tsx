@@ -36,7 +36,7 @@ export default function Projects() {
                   rel="noopener noreferrer"
                   className="text-xs text-[#007AFF] hover:text-[#0066DD] transition-colors"
                 >
-                  Live ↗
+                  {project.linkLabel ?? "Live"} ↗
                 </a>
               )}
               {project.repo && (
