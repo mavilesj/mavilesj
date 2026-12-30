@@ -72,14 +72,17 @@ export const projects: {
   description: string;
   tags: string[];
   link?: string;
+  linkLabel?: string;
   repo?: string;
 }[] = [
   {
-    title: "Steps Tracking App",
+    title: "MinimalSteps",
     description:
-      "iOS step tracker integrated with HealthKit for accurate metrics. Minimal UI with daily stats and trend visualization.",
-    tags: ["Swift", "SwiftUI", "HealthKit", "iOS"],
-  }
+      "Ad-free iPhone step counter with a daily progress ring, weekly history, streaks and Home Screen widgets. Data stays on device through Apple Health.",
+    tags: ["Swift", "SwiftUI", "HealthKit", "WidgetKit", "iOS"],
+    link: "https://apps.apple.com/app/id6761653692",
+    linkLabel: "App Store",
+  },
 ];
 
 export const education: {
