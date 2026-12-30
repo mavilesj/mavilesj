@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Miguel Avilés Jenkins
 
-## Getting Started
+Senior Software Engineer at HPE Aruba Networks and iOS developer, based in Costa Rica.
 
-First, run the development server:
+I've spent 10+ years testing enterprise networking products: leading QA teams, building Python automation and working deep in L2/L3 stacks. I bring the same precision to the iOS apps I build with SwiftUI.
+
+**[Portfolio](https://mavilesj.github.io/mavilesj/)** · **[MinimalSteps on the App Store](https://apps.apple.com/app/id6761653692)** · **[Email](mailto:mavilesj@gmail.com)**
+
+## Projects
+
+- **[MinimalSteps](https://apps.apple.com/app/id6761653692)**: ad-free iPhone step counter with a daily progress ring, weekly history, streaks and Home Screen widgets. Built with SwiftUI, HealthKit and WidgetKit.
+- **Verdant** (in development): botanical plant care tracker for iOS, designed widget-first. Built with SwiftData, WidgetKit and App Intents.
+
+## Skills
+
+- **iOS:** Swift, SwiftUI, UIKit, HealthKit, CoreML, Firebase
+- **Automation and testing:** Python, Selenium, CI/CD, ISTQB certified
+- **Networking:** TCP/IP, VLAN, OSPF, BGP, IPv6, RADIUS, TACACS
+
+## About this repo
+
+This repo also holds the source of my portfolio site, built with Next.js and Tailwind CSS. Pushes to `main` deploy to GitHub Pages.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Then open http://localhost:3000/mavilesj. The site content lives in `lib/data.ts`.
