@@ -2,7 +2,7 @@ export const profile = {
   name: "Miguel Avilés Jenkins",
   title: "Senior Software Engineer & iOS Developer",
   email: "mavilesj@gmail.com",
-  github: "https://github.com/miguelavilesjenkins",
+  github: "https://github.com/mavilesj",
   linkedin: "https://linkedin.com/in/miguelavilesjenkins",
   location: "Atenas, Alajuela",
   summary:
@@ -82,6 +82,12 @@ export const projects: {
     tags: ["Swift", "SwiftUI", "HealthKit", "WidgetKit", "iOS"],
     link: "https://apps.apple.com/app/id6761653692",
     linkLabel: "App Store",
+  },
+  {
+    title: "Verdant (in development)",
+    description:
+      "Botanical plant care tracker for iOS. Designed widget-first, with interactive Home Screen widgets.",
+    tags: ["Swift", "SwiftData", "WidgetKit", "App Intents", "MVVM"],
   },
 ];
 
